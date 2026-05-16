@@ -1,0 +1,10 @@
+{
+  "id": "mobile-pdf-export",
+  "name": "Mobile PDF Export",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Export notes to PDF on iPhone and Android. Matches your current theme with controls for page size, orientation, and zoom — like Better Export to PDF but built for mobile.",
+  "author": "archiflux",
+  "authorUrl": "https://github.com/archiflux",
+  "isDesktopOnly": false
+}

@@ -1,0 +1,50 @@
+/* ──────────────────────────────────────────────────────────────────────────
+   Mobile PDF Export — plugin UI styles
+   ────────────────────────────────────────────────────────────────────────── */
+
+/* Modal width — comfortable on both mobile and desktop */
+.mobile-pdf-modal {
+  width: min(480px, 95vw);
+}
+
+/* File name shown below the modal title */
+.mobile-pdf-subtitle {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  margin: -8px 0 16px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Informational banner (iOS / Android guidance) */
+.mobile-pdf-ios-banner {
+  background: var(--background-modifier-info, rgba(0, 122, 255, 0.1));
+  border: 1px solid var(--color-blue, #007aff);
+  border-radius: var(--radius-m, 6px);
+  color: var(--text-normal);
+  font-size: var(--font-ui-smaller);
+  line-height: 1.5;
+  margin-bottom: 16px;
+  padding: 10px 12px;
+}
+
+/* Button row at the bottom of the modal */
+.mobile-pdf-button-row {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.mobile-pdf-button-row button {
+  min-width: 80px;
+}
+
+/* Make the zoom slider label monospace so the % number doesn't cause layout
+   shift as it changes */
+.mobile-pdf-modal .setting-item-description {
+  font-variant-numeric: tabular-nums;
+}
